@@ -1,0 +1,2 @@
+# privacy
+Terms of Privacy
